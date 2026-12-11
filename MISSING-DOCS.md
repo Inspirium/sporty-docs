@@ -20,25 +20,14 @@ remove it from this list.
 
 | Topic | Admin route | Suggested place |
 | --- | --- | --- |
-| League applications, league venues and partnerships with other clubs | `/admin/app/league-applications`, `/admin/app/venues`, `/admin/app/partnerships` | `interface/leagues` |
 | Correction requests and FIDE IDs | `/admin/app/members/corrections`, `/admin/app/members/fide` | `interface/members` |
 | Permissions for permission slips: the pages stay administrator-only by design (adr/0082) | | note only |
-
-### Website builder
-
-| Topic | Admin route |
-| --- | --- |
-| Styles, modules and navigation | `/admin/cms/styles`, `/modules`, `/navigation` |
-| Contact page, pages settings and CTA | `/admin/cms/pages/contact`, `/admin/cms/info`, `/admin/cms/cta` |
-| Courts and features modules on the website | `/admin/cms/courts`, `/admin/cms/features` |
-| Media library | `/admin/cms/media` |
 
 ## Thin: a page exists but says little
 
 | Page | Words (en) | What's missing |
 | --- | --- | --- |
 | `interface/courts/integrations/weblock` | 27 | a stub: setup steps, what it controls |
-| `website/*` (5 pages) | 127–257 each | screenshots and steps for each module |
 
 ## Not for the help centre
 
