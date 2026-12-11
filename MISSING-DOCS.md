@@ -20,14 +20,12 @@ remove it from this list.
 
 | Topic | Admin route | Suggested place |
 | --- | --- | --- |
-| Correction requests and FIDE IDs | `/admin/app/members/corrections`, `/admin/app/members/fide` | `interface/members` |
 | Permissions for permission slips: the pages stay administrator-only by design (adr/0082) | | note only |
 
 ## Thin: a page exists but says little
 
 | Page | Words (en) | What's missing |
 | --- | --- | --- |
-| `interface/courts/integrations/weblock` | 27 | a stub: setup steps, what it controls |
 
 ## Not for the help centre
 
