@@ -38,7 +38,6 @@ remove it from this list.
 | Page | Words (en) | What's missing |
 | --- | --- | --- |
 | `interface/courts/integrations/weblock` | 27 | a stub: setup steps, what it controls |
-| `interface/shop` | 170 | product types, stock and the product form's settings |
 | `website/*` (5 pages) | 127–257 each | screenshots and steps for each module |
 
 ## Not for the help centre
