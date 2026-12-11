@@ -22,7 +22,6 @@ remove it from this list.
 | --- | --- | --- |
 | League applications, league venues and partnerships with other clubs | `/admin/app/league-applications`, `/admin/app/venues`, `/admin/app/partnerships` | `interface/leagues` |
 | Correction requests and FIDE IDs | `/admin/app/members/corrections`, `/admin/app/members/fide` | `interface/members` |
-| TVs (SportyPlus TV) | `/admin/app/settings/tvs` | `interface/settings/tvs` |
 | Shop orders, new order at the desk, refunds and invoices | `/admin/cms/shop/orders`, `/admin/cms/shop/refunds`, `/admin/invoices` | `interface/shop/orders` |
 | Card transactions and Stripe payouts | `/admin/app/business/gateway/stripe/payments` | `interface/payments` |
 | Email templates, transactional emails and the sending address (one paragraph each today) | `/admin/app/emails/templates`, `/transactionals`, `/sending` | `interface/emails/templates-and-sending` |
