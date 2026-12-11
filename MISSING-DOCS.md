@@ -22,7 +22,6 @@ remove it from this list.
 | --- | --- | --- |
 | League applications, league venues and partnerships with other clubs | `/admin/app/league-applications`, `/admin/app/venues`, `/admin/app/partnerships` | `interface/leagues` |
 | Correction requests and FIDE IDs | `/admin/app/members/corrections`, `/admin/app/members/fide` | `interface/members` |
-| Card transactions and Stripe payouts | `/admin/app/business/gateway/stripe/payments` | `interface/payments` |
 | Email templates, transactional emails and the sending address (one paragraph each today) | `/admin/app/emails/templates`, `/transactionals`, `/sending` | `interface/emails/templates-and-sending` |
 | Permissions for permission slips: the pages stay administrator-only by design (adr/0082) | | note only |
 
@@ -40,7 +39,7 @@ remove it from this list.
 | Page | Words (en) | What's missing |
 | --- | --- | --- |
 | `interface/courts/integrations/weblock` | 27 | a stub: setup steps, what it controls |
-| `interface/shop` | 162 | product types, stock, variants, orders |
+| `interface/shop` | 170 | product types, stock and the product form's settings |
 | `interface/reports` | 167 | each report: what it shows, filters, exports |
 | `interface/emails` | 200 | templates, transactional emails, sending address |
 | `website/*` (5 pages) | 127–257 each | screenshots and steps for each module |
