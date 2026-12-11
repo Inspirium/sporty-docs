@@ -44,7 +44,6 @@ remove it from this list.
 | `interface/courts/integrations/weblock` | 27 | a stub: setup steps, what it controls |
 | `interface/shop` | 162 | product types, stock, variants, orders |
 | `interface/reports` | 167 | each report: what it shows, filters, exports |
-| `interface/settings` (Invoices) | – | fiscalisation covers Croatia only; Slovenia (FURS, adr/0067) is live |
 | `interface/emails` | 200 | templates, transactional emails, sending address |
 | `website/*` (5 pages) | 127–257 each | screenshots and steps for each module |
 
