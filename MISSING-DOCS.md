@@ -16,7 +16,6 @@ remove it from this list.
 | Topic | Admin route | Suggested place |
 | --- | --- | --- |
 | **Member wallets and credits (admin side):** topping up, refunds to the wallet, credit balances | member page, payments | `interface/payments/wallets` |
-| **Point of sale:** till devices, the Sporty POS app, Tap to Pay | `/admin/app/settings/pos-devices` | `interface/shop/point-of-sale` |
 | **Work orders and problem reports:** raising, assigning and closing them; employees' "My work" | `/admin/app/work-orders`, `/admin/app/problem-reports` | new section `interface/operations` |
 | **Your SportyPlus subscription and organisation:** SportyPlus invoices, organisation users and clubs, the audit log and change log | `/admin/organisation/*`, `/admin/app/change-log` | new page `interface/settings/organisation` |
 
