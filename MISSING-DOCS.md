@@ -39,7 +39,6 @@ remove it from this list.
 | --- | --- | --- |
 | `interface/courts/integrations/weblock` | 27 | a stub: setup steps, what it controls |
 | `interface/shop` | 170 | product types, stock and the product form's settings |
-| `interface/reports` | 167 | each report: what it shows, filters, exports |
 | `website/*` (5 pages) | 127–257 each | screenshots and steps for each module |
 
 ## Not for the help centre
