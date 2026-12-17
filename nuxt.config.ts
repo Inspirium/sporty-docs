@@ -94,9 +94,31 @@ export default defineNuxtConfig({
         }
     },
     llms: {
-        domain: 'https://www.sporty.plus',
+        // The docs are served from docs.sporty.plus; every link in llms.txt is built from this.
+        domain: 'https://docs.sporty.plus',
         title: 'SportyPlus',
         description: 'Sports management platform',
+        sections: [
+            {
+                title: 'MCP server',
+                description: 'SportyPlus runs a remote MCP server at https://api.sporty.plus/mcp (streamable HTTP, OAuth 2.1 with dynamic client registration). The tools it gives depend on who signs in: club administrators run their clubs, members manage their own bookings, results and competitions, and buyers book and pay for court time through agent checkout.',
+                links: [
+                    { title: 'AI agents', href: 'https://docs.sporty.plus/en/interface/settings/ai-agents', description: 'Connect Claude or another assistant to your club, and what it can and cannot do' },
+                    { title: 'MCP and AI clients', href: 'https://docs.sporty.plus/en/oauth/mcp-and-ai-clients', description: 'Dynamic client registration and the MCP server' },
+                    { title: 'Club administration tools', href: 'https://docs.sporty.plus/en/oauth/mcp-club-tools' },
+                    { title: 'Member tools', href: 'https://docs.sporty.plus/en/oauth/mcp-member-tools' },
+                    { title: 'Checkout tools', href: 'https://docs.sporty.plus/en/oauth/mcp-checkout-tools' },
+                    { title: 'OAuth protected resource metadata', href: 'https://api.sporty.plus/.well-known/oauth-protected-resource/mcp' },
+                ],
+            },
+            // @nuxt/content only lists the pages by itself when no section is configured, so with
+            // the MCP section above each collection has to be named here.
+            ...['en', 'hr', 'fr'].flatMap((locale) => ['landing', 'docs'].map((kind) => ({
+                title: `${kind === 'landing' ? 'Landing' : 'Docs'} ${locale.charAt(0).toUpperCase()}${locale.slice(1)}`,
+                contentCollection: `${kind}_${locale}`,
+                contentFilters: [{ field: 'extension', operator: '=', value: 'md' }],
+            }))),
+        ],
         full: {
             title: 'SportyPlus',
             description: 'Sports management platform',
